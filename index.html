@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamari Pyaari Si Kahani ❤️</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for gorgeous typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for cute icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #ffe5ec 0%, #ffc2d1 50%, #f9bec7 100%);
+            overflow-x: hidden;
+        }
+        .romantic-font {
+            font-family: 'Dancing Script', cursive;
+        }
+        .handwritten {
+            font-family: 'Caveat', cursive;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 182, 193, 0.5);
+        }
+        /* Custom timeline line style */
+        .timeline-line {
+            position: absolute;
+            left: 24px;
+            top: 10px;
+            bottom: 10px;
+            width: 4px;
+            background: linear-gradient(180deg, #ff4d6d 0%, #ffb3c1 100%);
+            border-radius: 2px;
+        }
+        /* Sticky Note animations */
+        .sticky-note {
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.08);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .sticky-note:hover {
+            transform: scale(1.05) rotate(-1deg);
+            box-shadow: 10px 10px 20px rgba(0,0,0,0.12);
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-24 relative text-gray-800">
+
+    <!-- Main Content wrapper -->
+    <main class="w-full max-w-xl mx-auto px-4 mt-8">
+        
+        <!-- Header / Universe Connection Section -->
+        <header class="text-center mb-10 mt-6 bg-white/50 p-6 rounded-3xl border border-white/60 shadow-lg backdrop-blur-md">
+            <h1 class="text-5xl md:text-6xl text-pink-600 font-bold romantic-font drop-shadow-sm mb-2">Hamari Kahani ✨</h1>
+            <div class="mt-4 flex flex-col items-center justify-center gap-2">
+                <span class="text-3xl text-rose-500"><i class="fas fa-om"></i></span>
+                <p class="text-sm md:text-base font-bold text-pink-800 italic leading-relaxed px-4 handwritten text-2xl">
+                    "Pata hai... Is puri universe ne saajish karke hum dono ko milaya hai. Radha-Krishna ne khud humein bless kiya hai, tabhi toh itne long distance ke baad bhi humara pyaar sabse alag aur sacha hai! 🙏❤️🌸"
+                </p>
+            </div>
+        </header>
+
+        <!-- Live Love Counter Section -->
+        <section class="glass rounded-3xl p-6 shadow-2xl text-center mb-10 border border-pink-200">
+            <h3 class="text-lg font-bold text-pink-700 uppercase tracking-widest mb-4 flex items-center justify-center gap-2">
+                <i class="fas fa-hourglass-half text-pink-500 animate-spin-slow"></i> Humare Saath Ke Hasin Pal <i class="fas fa-heart text-pink-500"></i>
+            </h3>
+            <p class="text-xs text-gray-600 mb-4 font-medium italic">26 March 2026, Raat 9:18 PM se lekar ab tak aur hamesha...</p>
+            
+            <div id="counter" class="grid grid-cols-4 gap-3 text-pink-800">
+                <div class="bg-white py-3 rounded-2xl shadow-md border border-pink-100">
+                    <span id="days" class="block text-3xl font-black text-pink-600">0</span>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-gray-400">Days</span>
+                </div>
+                <div class="bg-white py-3 rounded-2xl shadow-md border border-pink-100">
+                    <span id="hours" class="block text-3xl font-black text-pink-600">0</span>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-gray-400">Hours</span>
+                </div>
+                <div class="bg-white py-3 rounded-2xl shadow-md border border-pink-100">
+                    <span id="mins" class="block text-3xl font-black text-pink-600">0</span>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-gray-400">Mins</span>
+                </div>
+                <div class="bg-white py-3 rounded-2xl shadow-md border border-pink-100">
+                    <span id="secs" class="block text-3xl font-black text-pink-600">0</span>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-gray-400">Secs</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Deep Personal Memories Timeline -->
+        <section class="glass rounded-3xl p-6 shadow-2xl mb-10 relative">
+            <h3 class="text-3xl text-pink-600 font-bold romantic-font text-center mb-8">
+                <i class="fas fa-star text-yellow-400 text-xl"></i> Woh Yaadein Jo Dil Ke Paas Hain <i class="fas fa-heart text-rose-500 text-xl"></i>
+            </h3>
+            
+            <div class="relative pl-10 space-y-8">
+                <div class="timeline-line"></div>
+
+                <!-- Memory 1: 26 March 2026 -->
+                <div class="relative">
+                    <div class="absolute -left-[34px] top-1 bg-pink-500 text-white w-6 h-6 rounded-full flex items-center justify-center shadow-md z-10">
+                        <i class="fas fa-comments text-[10px]"></i>
+                    </div>
+                    <div class="bg-white/90 p-4 rounded-2xl border border-pink-100 shadow-sm hover:shadow-md transition-shadow">
+                        <p class="text-xs text-pink-500 font-extrabold uppercase tracking-wider">26 March 2026, 9:18 PM</p>
+                        <h4 class="font-bold text-pink-700 text-base mt-0.5">Pehli Baar Jab Baat Hui... 💬</h4>
+                        <p class="text-gray-700 mt-2 leading-relaxed handwritten text-2xl font-bold">
+                            "Aisa nahi tha ki maine tumse pehle kabhi baat nahi ki thi... par jo feeling us din chat par pehli baar tumse baat karte waqt aayi thi na, woh sabse alag thi. Wo feeling mere dil ko chhu gayi thi."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Memory 2: 2 April 2026 -->
+                <div class="relative">
+                    <div class="absolute -left-[34px] top-1 bg-pink-500 text-white w-6 h-6 rounded-full flex items-center justify-center shadow-md z-10">
+                        <i class="fas fa-phone-alt text-[10px]"></i>
+                    </div>
+                    <div class="bg-white/90 p-4 rounded-2xl border border-pink-100 shadow-sm hover:shadow-md transition-shadow">
+                        <p class="text-xs text-pink-500 font-extrabold uppercase tracking-wider">2 April 2026</p>
+                        <h4 class="font-bold text-pink-700 text-base mt-0.5">Pehli Baar Tumhari Awaaz... 📞</h4>
+                        <p class="text-gray-700 mt-2 leading-relaxed handwritten text-2xl font-bold">
+                            "Jab pehli baar maine tumhara aawaz suna to mujhe bahut khushi hui thi. Wo meethi si aawaz sun kar dil ko jo sukoon mila, use main kabhi nahi bhul sakta."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Memory 3: 2 May 2026 -->
+                <div class="relative">
+                    <div class="absolute -left-[34px] top-1 bg-rose-500 text-white w-6 h-6 rounded-full flex items-center justify-center shadow-md z-10">
+                        <i class="fas fa-house-user text-[10px]"></i>
+                    </div>
+                    <div class="bg-white/95 p-5 rounded-2xl border-2 border-pink-300 shadow-md transform rotate-[-0.5deg]">
+                        <p class="text-xs text-rose-500 font-extrabold uppercase tracking-wider">2 May 2026</p>
+                        <h4 class="font-bold text-rose-700 text-md mt-0.5 flex items-center gap-1.5">Aapke Ghar Pehli Mulaqat 🏠💞</h4>
+                        <p class="text-xs text-gray-500 font-medium italic mt-0.5">Raat 10:45 PM se Subah 3:45 AM tak...</p>
+                        <p class="text-sm text-gray-700 mt-3 leading-relaxed text-justify">
+                            Hum dono hi thode nervous the par main andar se itna khush tha na! Mujhe malum hai aap bhi khush the pr show nahi kar rahe the. Jab aapne pehli baar mujhe pani laakar diya... kya bataun yaar, mere liye sabse kathin kaam tha aapke samne baithke aapse baat karna. Wo feelings... hayeee 🥰🥰
+                        </p>
+                        <p class="text-sm text-gray-700 mt-2 leading-relaxed text-justify">
+                            Ek itne lambe long-distance ke baad hum pehli baar mile the. <strong class="text-rose-600">Wo first kiss mujhe abhi bhi yaad hai</strong>, use main kabhi nahi bhul sakta! 
+                        </p>
+                        <div class="mt-3 bg-red-50 p-3 rounded-xl border-l-4 border-red-400 text-xs italic text-gray-700 font-medium">
+                            Mujhe us din wahan se wapas aane ka mann bilkul nahi tha, lag raha tha waqt ruk jaye. Jane ke naam par meri aankhon mein aansu aa gaye the... par jo aapne mere aansu poche na, mere liye wo ek <span class="font-bold text-red-500">vardan</span> tha, meri mangi hui dua ya koi haseen sapna jo poora ho gaya ho! 🥺✨
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Memory 4: 4 May 2026 -->
+                <div class="relative">
+                    <div class="absolute -left-[34px] top-1 bg-purple-500 text-white w-6 h-6 rounded-full flex items-center justify-center shadow-md z-10">
+                        <i class="fas fa-moon text-[10px]"></i>
+                    </div>
+                    <div class="bg-white/95 p-5 rounded-2xl border-2 border-purple-300 shadow-md transform rotate-[0.5deg]">
+                        <p class="text-xs text-purple-600 font-extrabold uppercase tracking-wider">4 May 2026</p>
+                        <h4 class="font-bold text-purple-800 text-md mt-0.5 flex items-center gap-1.5">Dusri Mulaqat Aur Woh Sukoon 🌙✨</h4>
+                        <p class="text-xs text-gray-500 font-medium italic mt-0.5">Raat 9:43 PM se Subah 4:22 AM tak...</p>
+                        <p class="text-sm text-gray-700 mt-3 leading-relaxed text-justify">
+                            Mujhe nahi malum tha ki jab main pehli baar aapke ghar aaya tha, toh hum fir kab aapse waise mil sakte the. Par dekho hamari destiny kaisi thi ki hum fir mil gaye, aur wo bhi bohot jaldi! Jab main aapke ghar dusri baar aaya, meri khushi ka thikana nahi tha.
+                        </p>
+                        <p class="text-sm text-gray-700 mt-2 leading-relaxed text-justify">
+                            Jab aapne apne hathon se mujhe paani pilaya na... <span class="text-pink-600 font-bold">hayeee 🥰🥰🥰</span> main kya bataun yaar, mere liye ye zindagi ka sabse achha pal raha hai javascript se main aapse mila hoon. Aur wo sukoon jo aapki baahon mein sone mein tha na, kasam se main explain nahi kar sakta.
+                        </p>
+                        <div class="mt-3 bg-purple-50 p-3 rounded-xl border-l-4 border-purple-400 text-xs italic text-gray-700 font-medium">
+                            Bas ab yahi pray karo ki hum jaldi se ek ho jayein... aapko mere ghar wale aur humein aapke ghar wale jaldi se khushi-khushi accept kar lein. 🙏💖
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Deep Heartfelt Letter Section -->
+        <section class="glass rounded-3xl p-6 shadow-2xl mb-10 border-2 border-rose-200">
+            <h3 class="text-4xl text-rose-600 font-bold romantic-font text-center mb-6 drop-shadow-sm">
+                Meri Zindagi Ka Ek Hi Sach 💌
+            </h3>
+            
+            <div class="bg-white/70 p-5 rounded-2xl shadow-inner text-gray-800 space-y-4 handwritten text-2xl font-bold leading-relaxed">
+                <p>
+                    Dekho... mera koi jeene ka irada nahi tha tumse milne ke pehle. Par tumse milne ke baad mujhe jeene ki ek khubsurat wajah mil gayi 🥺🥺. Aur ab main jeena chahta hoon, sirf tumhare saath.
+                </p>
+                <p>
+                    Ab meri zindagi tumhare hathon mein hai, agar tum chaho toh ise sudhar do ya bigad do, mujhe dono manzoor hai. I love you janeman! 😚☺️
+                </p>
+                <p>
+                    Mujhe khushi tumhare saath jeene mein hai, akele nahi... aur shayad main ab na jee saku tere bin. Ye ab tumhe bhi pata chal hi gaya hoga. Ek din tumhe nahi dekhta hoon na toh jee ghabrata hai mera, par dekh leta hoon toh <span class="text-rose-500 font-extrabold">hayeee 🥰😚</span>.
+                </p>
+                
+                <div class="my-6 py-4 border-y-2 border-rose-300 text-center">
+                    <span class="text-3xl text-rose-600 font-bold font-sans tracking-tight block mb-2 drop-shadow-md">
+                        "Darling, you are my heart beat and I don't want to stop it 😭❤️"
+                    </span>
+                </div>
+
+                <p class="text-center text-rose-800 font-bold">
+                    Bas main itna hi kahunga ki zindagi bhar tumhara intezaar karna mujhe manzoor hai, <br>par tumhari jagah is dil mein koi aur kabhi nahi le payega! Bas! 🔒💖
+                </p>
+            </div>
+        </section>
+
+        <!-- Tap to Reveal Sticky Notes -->
+        <section class="mb-10 text-center">
+            <h3 class="text-3xl text-pink-600 font-bold romantic-font mb-4">Click Karke Secret Padho... 📝</h3>
+            <p class="text-xs text-pink-800 uppercase tracking-widest mb-6 font-bold">In notes par tap karo</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-left">
+                <!-- Note 1 -->
+                <div class="sticky-note bg-yellow-100/95 p-5 rounded-xl border-l-4 border-yellow-400 cursor-pointer h-36 flex items-center justify-center text-center group" onclick="revealNote(this, 'Jab tum gussa karti ho na ya care karti ho na, to mujhe bahut accha lagta hai! Maine pehle apne parents ke sivaye kisi ki baat nahi maani thi, par ab tumhara har kehna maanne laga hoon... ❤️')">
+                    <span class="text-gray-700 font-bold group-hover:text-pink-600 transition-colors handwritten text-3xl">Note #1: Tumhara Gussa 🤔</span>
+                </div>
+                <!-- Note 2 -->
+                <div class="sticky-note bg-pink-100/95 p-5 rounded-xl border-l-4 border-pink-400 cursor-pointer h-36 flex items-center justify-center text-center group" onclick="revealNote(this, 'Main tumhare samne thoda sa bacha ban jata hoon kyuki tum mujhe samajhti ho, mujhse pyaar karti ho aur dher sara care bhi karti ho! 🥰👶')">
+                    <span class="text-gray-700 font-bold group-hover:text-pink-600 transition-colors handwritten text-3xl">Note #2: Mera Bacha Banna 🧸</span>
+                </div>
+                <!-- Note 3 -->
+                <div class="sticky-note bg-blue-100/95 p-5 rounded-xl border-l-4 border-blue-400 cursor-pointer h-36 flex items-center justify-center text-center group" onclick="revealNote(this, 'Main aapki kya tareef karu? Yahan din guzar jayenge lekin aapki tareef khatam nahi hogi! Mere saare lafz kam pad jayenge aapki khoobsurati ke aage... ✨🌹')">
+                    <span class="text-gray-700 font-bold group-hover:text-pink-600 transition-colors handwritten text-3xl">Note #3: Aapki Tareef 🌹</span>
+                </div>
+                <!-- Note 4 -->
+                <div class="sticky-note bg-purple-100/95 p-5 rounded-xl border-l-4 border-purple-400 cursor-pointer h-36 flex items-center justify-center text-center group" onclick="revealNote(this, 'Aap meri zindagi ke wo shakhs ho jise main kabhi khona nahi chahta. Aap bahut zyada special ho darling! Love you so much! 😚🥰💖')">
+                    <span class="text-gray-700 font-bold group-hover:text-pink-600 transition-colors handwritten text-3xl">Note #4: Mera Pyaar 🔒👑</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Mood Meter Slider -->
+        <section class="glass rounded-3xl p-6 shadow-2xl text-center mb-6">
+            <h3 class="text-3xl text-pink-700 font-bold mb-2 romantic-font">Tumhara Aaj Ka Mood Kya Hai? 🤔</h3>
+            <p class="text-xs text-gray-600 font-bold mb-6 uppercase tracking-wider">Slider ko aage peeche karke dekho</p>
+            
+            <div class="px-4">
+                <input type="range" id="moodSlider" min="1" max="4" value="1" class="w-full accent-pink-500 cursor-pointer h-2 bg-pink-200 rounded-lg appearance-none">
+                <div class="flex justify-between text-2xl mt-3 font-bold">
+                    <span>😊</span>
+                    <span>🥰</span>
+                    <span>😡</span>
+                    <span>🥺</span>
+                </div>
+            </div>
+            
+            <!-- Dynamic Message Area -->
+            <div id="moodMessageContainer" class="mt-6 bg-white/90 p-4 rounded-xl border border-pink-200 transition-all min-h-[80px] flex items-center justify-center shadow-sm">
+                <p id="moodMessage" class="text-base text-pink-700 font-bold italic leading-relaxed">"Uff! Jab tum smile karti ho na, toh sach mein mera poora din ban jata hai! Hamesha aise hi khush raha karo!" ✨</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        // --- Continuous Love Counter Logic ---
+        function updateLoveCounter() {
+            // Precise target date: March 26, 2026 at 9:18 PM (Month 2 is March in JS)
+            const startDate = new Date(2026, 2, 26, 21, 18, 0).getTime(); 
+            const now = new Date().getTime();
+            const difference = now - startDate;
+
+            if (difference > 0) {
+                const d = Math.floor(difference / (1000 * 60 * 60 * 24));
+                const h = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const m = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+                const s = Math.floor((difference % (1000 * 60)) / 1000);
+
+                document.getElementById('days').innerText = d;
+                document.getElementById('hours').innerText = h;
+                document.getElementById('mins').innerText = m;
+                document.getElementById('secs').innerText = s;
+            }
+        }
+        setInterval(updateLoveCounter, 1000);
+        updateLoveCounter();
+
+        // --- Sticky Notes Reveal Logic ---
+        function revealNote(element, secretText) {
+            element.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+                element.innerHTML = `<p class="text-sm md:text-base text-gray-800 font-bold px-2 text-center transition-all leading-relaxed">${secretText}</p>`;
+                element.style.transform = 'scale(1.02)';
+                element.classList.remove('cursor-pointer');
+                element.onclick = null; // Disable further clicks
+            }, 150);
+        }
+
+        // --- Mood Meter Drag Text Engine ---
+        const slider = document.getElementById('moodSlider');
+        const moodText = document.getElementById('moodMessage');
+
+        const moodDatabase = {
+            1: "Uff! Jab tum smile karti ho na, toh sach mein mera poora din ban jata hai! Hamesha aise hi khush raha karo! ✨💖",
+            2: "Mera sabse favourite mood! Jab tum mujhse dher saara pyaar karti ho aur meri parwah karti ho... lagta hai jannat yahin hai! 🥰👑",
+            3: "Arre re! Gussa mat ho darling. Pata hai na javascript tum gussa karti ho tab bhi mujhe bohot pyaari lagti ho, par pleasejaan maan jao na! 😡👉👈",
+            4: "Oho... itna emotional kyun ho rahe ho? Main hamesha tumhare saath hoon, tumhari har khushi aur gham mein! 🥺❤️"
+        };
+
+        slider.addEventListener('input', (e) => {
+            const value = e.target.value;
+            moodText.innerText = moodDatabase[value];
+        });
+    </script>
+</body>
+</html>
